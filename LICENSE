@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 HONOR BRI-XX macOS port contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+SCOPE NOTE
+
+This MIT license applies ONLY to the original work authored for this
+repository (documentation, scripts under tools/ that are not marked otherwise,
+and the SSDT sources written for this port).
+
+It does NOT apply to third-party components bundled in this repository such as
+OpenCore, Lilu, VirtualSMC, AppleALC, VoodooI2C, VoodooPS2, USBToolBox,
+WCN6855 drivers, PhxBringup/PhxAccel/PhxCPPCP/NVMTLDriver, GPU/VCN firmware
+microcode, and similar files. Those remain under their respective licenses as
+listed in NOTICE.md and in the LICENSES/ directory. In particular, parts
+derived from NullMoth (PhxAccel, NVMTLDriver) are licensed under
+PolyForm Noncommercial 1.0.0 (non-commercial use only).
+
+A copy of this repository as a whole is therefore NOT distributable under MIT
+alone; keep NOTICE.md, LICENSES/ and all third-party notices intact.

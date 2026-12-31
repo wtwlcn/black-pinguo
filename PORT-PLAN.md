@@ -348,7 +348,8 @@ python tools/build_port_package.py   # 重新生成 config/显示/USB 产物
 ├── README.md / PORT-PLAN.md / BOOT-GUIDE.md   ← 结论 / 逐项方案 / 分阶段排错
 ├── BUGS.md                                    ← 缺陷台账（B-xx 编号 + S1–S4 分级）
 ├── docs/INSTALL.md             ← ★ 完整安装文档：镜像下载教程 + DiskGenius 无 U 盘双系统
-├── PRIVACY.md / NOTICE.md                     ← 脱敏说明 / 上游归属与许可
+├── PRIVACY.md / NOTICE.md / DISCLAIMER.md     ← 脱敏说明 / 上游归属与许可 / 法律声明
+├── LICENSE / LICENSES/                        ← 原创部分 MIT；第三方许可全文
 ├── EFI/                        ← 直接复制到 ESP 即可引导
 │   ├── BOOT/BOOTx64.efi
 │   └── OC/

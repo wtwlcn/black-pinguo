@@ -15,6 +15,7 @@
 - **kaoyuyiqiba/NFA765-macOS** — 同芯片早期方案（Sequoia 15.8.1 验证，未采用）
 - **bbbbrt/mechrevo-wujie14pro-7840hs-780m-hackintosh-efi** — Phoenix ACP 6.3 版 `AMDMicrophone.kext`（MIT，上游 qhuyduong/AMDMicrophone），存档于 `community/mic/`
 - **yuyufeimike-commits/MECHREVO-Xingyao14-255-780M-macOS-Tahoe-Hackintosh** — S4 休眠组件 `SSDT-S3-FAKE` + `PhxSleepPolicy.kext`，存档于 `community/sleep/S4/`
+- **luuumi-dev/nullarc** — `SSDT-ALIB.aml`（USB-C PD ALIB 修复，nullarc B-01），存档于 `community/alib/`；MIT / GPL-2.0-only
 - **bluuesmokes/AMDACP6xMic** / **vodangtue/Hackintosh-MSI-Bravo15-Radeon660M** — 其它 ACP 麦克风 kext（仅记录，未采用）
 
 ## 本仓库包含的上游文件
@@ -33,6 +34,7 @@
 | `EFI/OC/Kexts/SimpleHDA` | laobamac/SimpleHDA | Tahoe 1.0.3 |
 | `EFI/OC/Kexts/AMDMicrophone.kext`（=`community/mic/AMDMicrophone-Phoenix/`） | bbbbrt/mechrevo-wujie14pro-7840hs-780m-hackintosh-efi（上游 qhuyduong/AMDMicrophone） | MIT；已合入，EFI 内默认禁用 |
 | `EFI/OC/ACPI/SSDT-S3-FAKE.aml` `EFI/OC/Kexts/PhxSleepPolicy.kext`（=`community/sleep/S4/`） | yuyufeimike-commits/MECHREVO-Xingyao14-255-780M-macOS-Tahoe-Hackintosh | 已合入并启用 |
+| `EFI/OC/ACPI/SSDT-ALIB.aml`（=`community/alib/`） | luuumi-dev/nullarc | 已合入并启用（配 `ALIB→XLIB` 补丁）|
 | `EFI/OC/Kexts/AMFIPass` `AppleMCEReporterDisabler` | dortania/OpenCore-Legacy-Patcher 的 `payloads/Kexts/`（这两者无独立 release 仓库） | 1.4.1 / 1.0.0 |
 | `EFI/OC/Kexts/PhxBringup` `PhxCPPC` `PhxAccel` `XHCILagFix`、`EFI/ACPI/SSDT-USB-Reset.aml` | lhdswl/mechrevo-wujie14-macos-tahoe | HEAD |
 | `post-install/native-metal` `phxva` `nvmtl` | 同上 `scripts/macos/build-out/` | HEAD |
@@ -46,3 +48,37 @@
 
 仅供**非商业研究与个人学习**使用。黑苹果安装可能违反 Apple 软件许可协议，
 使用者需自行承担风险与合规责任。上游 PolyForm Noncommercial 部分禁止商业使用。
+
+## 许可分层（哪些部分适用什么许可）
+
+| 部分 | 许可 | 说明 |
+|---|---|---|
+| 本仓库原创文档、自研脚本、原创 SSDT 源码 | **MIT**（见 `LICENSE`） | 不含第三方文件 |
+| `PhxAccel`、`NVMTLDriver` 等源自 NullMoth 的部分 | **PolyForm Noncommercial 1.0.0** | **仅限非商业使用**；须附下述 Required Notice |
+| `post-install/firmware/*.bin`（GPU/VCN 微码） | **AMD Redistributable Firmware License** | 仅二进制再分发；**禁止逆向工程**；受美国出口管制约束 |
+| OpenCore / Lilu / VirtualSMC / AppleALC / VoodooI2C / VoodooPS2 等 Acidanthera 与社区组件 | BSD-3-Clause / GPL-3.0 / MIT 等，各归原仓库 | 以各上游为准 |
+| `AirportWCN6855` 等 WCN6855 驱动 | 以 `tianang051-art/WCN6855-macOS` 为准 | — |
+| `AMDMicrophone.kext` | MIT（上游 qhuyduong/AMDMicrophone） | — |
+
+**Required Notice（PolyForm Noncommercial 1.0.0）**：
+
+```text
+Required Notice: Copyright (c) 2026 NullMoth Systems (https://nullmothsystems.com)
+```
+
+许可全文见 `LICENSES/`：
+- `LICENSES/PolyForm-Noncommercial-1.0.0.txt`
+- `LICENSES/LICENSE.amdgpu.txt`
+
+## 不包含的 Apple 专有内容
+
+本仓库**不包含**任何 Apple 专有二进制、macOS 安装/恢复镜像、Apple 固件、SSV 密封卷文件、
+OEM VBIOS dump、ACPI `MSDM` 密钥或真实 SMBIOS 序列号。所有 macOS 系统文件均需使用者从自己
+合法取得的 macOS 安装中获得；使用前请自行生成自己的 SMBIOS 标识。
+
+## 免责声明
+
+完整法律声明与免责声明见 **`DISCLAIMER.md`**。要点：本仓库按「现状」提供、不附带任何担保；
+使用者自行承担数据丢失、设备损坏、保修失效与许可合规等全部风险；作者与贡献者不承担赔偿责任；
+本仓库与 Apple、荣耀、AMD、Qualcomm、Intel、Senary/Conexant 等公司**无任何关联或背书关系**；
+文中商标仅作描述性说明。**本声明不构成法律意见。**

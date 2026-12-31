@@ -102,6 +102,10 @@ EFI/                  ← 直接复制到 ESP：OpenCore.efi / config.plist / AC
 docs/INSTALL.md       ← 完整安装文档（镜像下载 · DiskGenius 双系统 · 安装后配置 · 排错）
 BOOT-GUIDE.md         ← 首次引导 P1→P7 分阶段手册
 BUGS.md               ← 缺陷台账（B-xx 编号 + S1–S4 分级 + 状态）
+DISCLAIMER.md         ← 法律声明与免责声明（使用即视为同意）
+LICENSE               ← 本仓库原创部分的 MIT 许可（第三方组件另有许可）
+LICENSES/             ← PolyForm Noncommercial 1.0.0、AMD 固件许可全文
+NOTICE.md             ← 第三方来源与许可分层
 PORT-PLAN.md          ← 逐项方案 + 实测依据 + 附录详表
 post-install/         ← 进系统后的 GPU 固件 / 运行时 / Metal / VCN / WujieBar（约 27 MiB）
 display/ usb/ audio/ acpi/  ← 本机实测产物与原始固件证据
@@ -133,4 +137,14 @@ tools/                ← 采集、解析、构建、合入脚本；upstream-uti
 - 首次 S4 休眠测试请插电并备好救砖 U 盘；验证前保持 `docs/INSTALL.md` §9.0 的 `pmset disablesleep 1`。nullarc B-08 警告：Firebat 上强制开 S3 唤醒会死机；本包 `SSDT-S3-FAKE` 正是这一路线，先做回滚再试。
 - 版本口径以 HEAD 实际脚本与产物为准（上游 README 存在 v71/Build85 vs v69/Build84 不一致）。
 
-脱敏说明见 [PRIVACY.md](PRIVACY.md)，上游归属与许可见 [NOTICE.md](NOTICE.md)。
+脱敏说明见 [PRIVACY.md](PRIVACY.md)，第三方来源与许可见 [NOTICE.md](NOTICE.md)，法律声明与免责声明见 [DISCLAIMER.md](DISCLAIMER.md)。
+
+---
+
+## 法律声明（摘要）
+
+- **非官方、非商业项目**，与 Apple、荣耀、AMD、Qualcomm、Intel、Senary/Conexant 等公司**无任何隶属或关联**；文中商标仅作描述性兼容说明。
+- **不含 Apple 专有内容**：不提供 macOS 安装镜像/恢复镜像、Apple 驱动/固件、VBIOS dump、MSDM 密钥或真实序列号；macOS 需你自行合法取得。
+- **第三方许可**：多数上游组件为 BSD/MIT/GPL，但 `PhxAccel`、`NVMTLDriver` 等源自 NullMoth 的部分适用 **PolyForm Noncommercial 1.0.0（仅限非商业）**；AMD GPU/VCN 微码仅可二进制再分发、禁止逆向工程。详情见 [NOTICE.md](NOTICE.md) 与 `LICENSES/`。
+- **无担保、风险自担**：本仓库按「AS IS」提供，不保证能启动/稳定；安装可能导致数据丢失、设备变砖、保修失效或违反 Apple 许可；作者与贡献者不承担任何责任。
+- 完整条款以 [DISCLAIMER.md](DISCLAIMER.md) 为准；**本声明不构成法律意见**，使用即视为同意。

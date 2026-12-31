@@ -423,8 +423,13 @@ ls -l /var/vm/sleepimage
 
 ---
 
-## §13 合规提示
+## §13 合规提示与法律声明
 
-Apple 软件许可协议限定 macOS 仅在 Apple 硬件上运行。本方案仅供**非商业研究与个人学习**，
-使用者自行承担风险与合规责任。上游部分组件遵循 PolyForm Noncommercial 1.0.0，禁止商业使用。
-详见 `NOTICE.md`。
+- **Apple 软件许可协议通常限定 macOS 仅在 Apple 硬件上运行**。本方案仅供个人学习、技术研究与**非商业**使用，
+  是否安装 macOS 由你自行判断并承担合规责任。
+- **PolyForm Noncommercial 1.0.0**：本仓库中源自 NullMoth 的组件（`PhxAccel`、`NVMTLDriver` 等）**禁止商业使用**，
+  并须附 `Required Notice: Copyright (c) 2026 NullMoth Systems (https://nullmothsystems.com)`。
+- **AMD GPU/VCN 微码**（`post-install/firmware/`）仅可按二进制形式再分发，**禁止逆向工程**。
+- 本仓库**不含**任何 Apple 专有镜像/驱动/固件、OEM VBIOS dump、MSDM 密钥或真实序列号；macOS 需自行合法取得。
+- 完整条款（无担保、风险自担、非官方声明、商标说明）见仓库根目录 **`DISCLAIMER.md`**；
+  第三方来源与许可分层见 **`NOTICE.md`** 与 **`LICENSES/`**。使用即视为同意。**本声明不构成法律意见。**
