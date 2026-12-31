@@ -1,0 +1,237 @@
+[
+  {
+    "action": "ACPI/Add REMOVE",
+    "target": "SSDT-CPUR.aml",
+    "reason": "SSDT-CPUR.aml (Disabled: Phoenix 7840HS defines _SB.PLTF.C000..C00F in BIOS SSDT2; B550/A520 SSDT-CPUR hangs LPC0 machines at PCI)"
+  },
+  {
+    "action": "ACPI/Add REMOVE",
+    "target": "SSDT-EC-USBX.aml",
+    "reason": "SSDT-EC-USBX.aml"
+  },
+  {
+    "action": "ACPI/Add REMOVE",
+    "target": "SSDT-HPET-PS2K.aml",
+    "reason": "SSDT-HPET-PS2K.aml"
+  },
+  {
+    "action": "ACPI/Add KEEP",
+    "target": "SSDT-USB-Reset.aml",
+    "reason": "RHUB paths identical on HONOR BRI-XX; no _STA collision"
+  },
+  {
+    "action": "ACPI/Add REMOVE",
+    "target": "SSDT-ALS0.aml",
+    "reason": "SSDT-ALS0.aml (Disabled: optional dummy ambient light sensor; not required and not bundled)"
+  },
+  {
+    "action": "ACPI/Add REMOVE",
+    "target": "SSDT-ALIB.aml",
+    "reason": "SSDT-ALIB.aml"
+  },
+  {
+    "action": "ACPI/Add REMOVE",
+    "target": "SSDT-ADP1.aml",
+    "reason": "SSDT-ADP1.aml"
+  },
+  {
+    "action": "ACPI/Add REMOVE",
+    "target": "SSDT-DEEPIDLE.aml",
+    "reason": "WUJIE 14 Deep Idle (S0ix) _SB.LPS0 & _GPE.LXEN"
+  },
+  {
+    "action": "ACPI/Add ADD",
+    "target": "SSDT-USBX.aml",
+    "reason": "HONOR BRI-XX: USB power properties (no USBX in DSDT)"
+  },
+  {
+    "action": "ACPI/Add ADD",
+    "target": "SSDT-KBD-CID.aml",
+    "reason": "HONOR BRI-XX: KBC0 _HID=FUJ7401 has no _CID; add PNP0303"
+  },
+  {
+    "action": "ACPI/Patch REMOVE",
+    "target": "_OSI to XOSI rename - requires SSDT-XOSI.aml",
+    "reason": "WUJIE14-only"
+  },
+  {
+    "action": "ACPI/Patch REMOVE",
+    "target": "Rename Method(ALIB,2) to XLIB in SSDT1 for SSDT-ALIB.aml",
+    "reason": "WUJIE14-only"
+  },
+  {
+    "action": "ACPI/Patch REMOVE",
+    "target": "PIC _CRS to XCRS",
+    "reason": "WUJIE14-only"
+  },
+  {
+    "action": "ACPI/Patch REMOVE",
+    "target": "TMR _CRS to XCRS",
+    "reason": "WUJIE14-only"
+  },
+  {
+    "action": "ACPI/Patch REMOVE",
+    "target": "RTC0 _CRS to XCRS",
+    "reason": "WUJIE14-only"
+  },
+  {
+    "action": "ACPI/Patch REMOVE",
+    "target": "HPET _STA to XSTA",
+    "reason": "WUJIE14-only"
+  },
+  {
+    "action": "ACPI/Patch REMOVE",
+    "target": "HPET _CRS to XCRS",
+    "reason": "WUJIE14-only"
+  },
+  {
+    "action": "ACPI/Patch REMOVE",
+    "target": "PS2K _CRS to XCRS",
+    "reason": "WUJIE14-only"
+  },
+  {
+    "action": "ACPI/Patch REMOVE",
+    "target": "ADP1 _PSR to XPSR",
+    "reason": "WUJIE14-only"
+  },
+  {
+    "action": "Kernel DISABLE",
+    "target": "itlwm.kext",
+    "reason": "Intel Wi-Fi only"
+  },
+  {
+    "action": "Kernel DISABLE",
+    "target": "IntelBluetoothFirmware.kext",
+    "reason": "Intel BT firmware loader; not applicable"
+  },
+  {
+    "action": "Kernel DISABLE",
+    "target": "IntelBTPatcher.kext",
+    "reason": "Intel BT only"
+  },
+  {
+    "action": "Kernel DISABLE",
+    "target": "BlueToolFixup.kext",
+    "reason": "no supported Bluetooth adapter present"
+  },
+  {
+    "action": "Kernel DISABLE",
+    "target": "USBPorts-Wujie14.kext",
+    "reason": "WUJIE14 port map, wrong topology"
+  },
+  {
+    "action": "Kernel DISABLE",
+    "target": "XHCILagFix.kext",
+    "reason": "WUJIE14 XHC1 ring0 routing; validate later"
+  },
+  {
+    "action": "Kernel DISABLE",
+    "target": "AirportItlwm.kext",
+    "reason": "Intel Wi-Fi only"
+  },
+  {
+    "action": "Kernel DISABLE",
+    "target": "BTLEAdvFixup.kext",
+    "reason": "Intel AX200 BLE adv fixup; not applicable"
+  },
+  {
+    "action": "Kernel DISABLE",
+    "target": "ForbiddenItlwm.kext",
+    "reason": "Intel AX200 only; this box has Qualcomm WCN685x"
+  },
+  {
+    "action": "Kernel DISABLE",
+    "target": "PhxS0ix.kext",
+    "reason": "needs WUJIE14 _SB.LPS0/_GPE.LXEN; absent here"
+  },
+  {
+    "action": "DeviceProperties KEEP",
+    "target": "PciRoot(0x0)/Pci(0x8,0x1)/Pci(0x0,0x6)",
+    "reason": "AMD HD Audio 1022:15E3 = GP17 func6, same path as WUJIE14"
+  },
+  {
+    "action": "DeviceProperties KEEP",
+    "target": "PciRoot(0x0)/Pci(0x2,0x2)/Pci(0x0,0x0)",
+    "reason": "built-in marker for NVMe/other; verify against own PCI tree"
+  },
+  {
+    "action": "boot-args REMOVE",
+    "target": "-btleadv",
+    "reason": "Intel BLE adv fixup flag"
+  },
+  {
+    "action": "NVRAM SET",
+    "target": "revcpuname",
+    "reason": "8845HS (display only; revcpu=0 kept)"
+  },
+  {
+    "action": "Misc/Entries CLEAR",
+    "target": "Windows/Ubuntu NVMe paths",
+    "reason": "WUJIE14 disk layout; regenerate with own paths or use ScanPolicy"
+  },
+  {
+    "action": "Kernel/Add",
+    "target": "BlueToolFixup.kext, IntelBTPatcher.kext, BluetoothWCN6855.kext, AirportWCN6855.kext",
+    "reason": "WCN6855 community Wi-Fi/Bluetooth stack (Tahoe 26 native), inserted after Lilu; AirportWCN6855 MinKernel 25.0.0"
+  },
+  {
+    "action": "DeviceProperties",
+    "target": "PciRoot(0x0)/Pci(0x8,0x1)/Pci(0x0,0x6)",
+    "reason": "layout-id 15 for SN6140 custom AppleALC (CodecID 0x14F11F87); official AppleALC had no entry"
+  },
+  {
+    "action": "DeviceProperties",
+    "target": "PciRoot(0x0)/Pci(0x2,0x2)/Pci(0x0,0x0)",
+    "reason": "WCN6855 Wi-Fi properties from GPP6.WLAN; pci-aspm-default=<00000000> prevents idle link drop"
+  },
+  {
+    "action": "NVRAM boot-args",
+    "target": "itlwm_cc=CN itlwm_he=1 -itlwmwpa3 -btlfxboardid -btlfxlemask",
+    "reason": "WCN6855 first-bringup flags; AirDrop/Continuity flags deliberately omitted until plain Wi-Fi+BT verified"
+  },
+  {
+    "action": "Kext AppleALC",
+    "target": "EFI/OC/Kexts/AppleALC.kext",
+    "reason": "replaced official 1.9.8 with chenhggu6475 SN6140-Test-v1 (v1.9.9, layout 15/16/17)"
+  },
+  {
+    "action": "Kext BluetoothWCN6855",
+    "target": "EFI/OC/Kexts/BluetoothWCN6855.kext",
+    "reason": "added Info.plist personality BluetoothWCN6855_0489_e0e1 (idVendor 1161, idProduct 57569) for this machine's BT USB ID"
+  },
+  {
+    "action": "ACPI/Add ADD",
+    "target": "SSDT-S3-FAKE.aml",
+    "reason": "Darwin-only _S3 so macOS can use S4 hibernate on firmware without S3 (from MECHREVO-Xingyao14-255 ref, 1002:1900)"
+  },
+  {
+    "action": "Kernel/Add ADD",
+    "target": "PhxSleepPolicy.kext",
+    "reason": "intercepts sleep policy, only allows kTypeHibernate (type 4 / mode 25); enabled after Lilu"
+  },
+  {
+    "action": "Kernel/Add ADD",
+    "target": "AMDMicrophone.kext",
+    "reason": "AMD ACP 6.3 Phoenix digital mic; DISABLED in OpenCore because IOAudioFamily loads late - install to /Library/Extensions after first boot"
+  },
+  {
+    "action": "Misc/Boot SET",
+    "target": "HibernateMode = Auto",
+    "reason": "S4 hibernate mode required by PhxSleepPolicy"
+  },
+  {
+    "action": "Booter/Quirks SET",
+    "target": "DiscardHibernateMap = True",
+    "reason": "required for hibernate restore on this platform"
+  },
+  {
+    "action": "ACPI/Patch ADD",
+    "target": "Method(ALIB,2) -> Method(XLIB,2), TableSignature SSDT, Count=1",
+    "reason": "HONOR BRI-XX OEM SSDT_HONOR_EDK2_____00000002.aml ALIB method body byte-identical to Firebat U6C; DSDT has 9 ALIB(0x0C) calls; nullarc B-01 USB-C PD stall fix"
+  },
+  {
+    "action": "ACPI/Add ADD",
+    "target": "SSDT-ALIB.aml (enabled, after SSDT-USB-Reset)",
+    "reason": "returns Zero for ALIB(0x0C) under Darwin, forwards to XLIB otherwise; paired with the ALIB->XLIB rename"
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "hdaudio_enum": [
+    {
+      "device": "FUNC_01&VEN_1002&DEV_AA01&SUBSYS_00AA0100&REV_1008",
+      "DeviceDesc": "@oem55.inf,%hdaudiodevicedescription%;AMD High Definition Audio Device",
+      "LocationInformation": "内部 High Definition Audio 总线",
+      "HardwareID": [
+        "HDAUDIO\\FUNC_01&VEN_1002&DEV_AA01&SUBSYS_00AA0100&REV_1008",
+        "HDAUDIO\\FUNC_01&VEN_1002&DEV_AA01&SUBSYS_00AA0100"
+      ],
+      "CompatibleIDs": [
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1002&CTLR_DEV_1640&VEN_1002&DEV_AA01&REV_1008",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1002&VEN_1002&DEV_AA01&REV_1008",
+        "HDAUDIO\\FUNC_01&VEN_1002&DEV_AA01&REV_1008",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1002&CTLR_DEV_1640&VEN_1002&DEV_AA01",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1002&VEN_1002&DEV_AA01",
+        "HDAUDIO\\FUNC_01&VEN_1002&DEV_AA01",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1002&CTLR_DEV_1640&VEN_1002",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1002&VEN_1002",
+        "HDAUDIO\\FUNC_01&VEN_1002",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1002&CTLR_DEV_1640",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1002",
+        "HDAUDIO\\FUNC_01&GF&VEN_1002&DEV_AA01&SUBSYS_00AA0100&REV_1008",
+        "HDAUDIO\\FUNC_01"
+      ],
+      "Service": "AtiHDAudioService",
+      "Mfg": "@oem55.inf,%amd%;Advanced Micro Devices"
+    },
+    {
+      "device": "FUNC_01&VEN_14F1&DEV_1F87&SUBSYS_1EE72057&REV_1001",
+      "DeviceDesc": "@oem28.inf,%codec.devicedesc%;Senary Audio",
+      "LocationInformation": "Internal High Definition Audio Bus",
+      "HardwareID": [
+        "HDAUDIO\\FUNC_01&VEN_14F1&DEV_1F87&SUBSYS_1EE72057&REV_1001",
+        "HDAUDIO\\FUNC_01&VEN_14F1&DEV_1F87&SUBSYS_1EE72057"
+      ],
+      "CompatibleIDs": [
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1022&CTLR_DEV_15E3&VEN_14F1&DEV_1F87&REV_1001",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1022&VEN_14F1&DEV_1F87&REV_1001",
+        "HDAUDIO\\FUNC_01&VEN_14F1&DEV_1F87&REV_1001",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1022&CTLR_DEV_15E3&VEN_14F1&DEV_1F87",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1022&VEN_14F1&DEV_1F87",
+        "HDAUDIO\\FUNC_01&VEN_14F1&DEV_1F87",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1022&CTLR_DEV_15E3&VEN_14F1",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1022&VEN_14F1",
+        "HDAUDIO\\FUNC_01&VEN_14F1",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1022&CTLR_DEV_15E3",
+        "HDAUDIO\\FUNC_01&CTLR_VEN_1022",
+        "HDAUDIO\\FUNC_01&GF&VEN_14F1&DEV_1F87&SUBSYS_1EE72057&REV_1001",
+        "HDAUDIO\\FUNC_01"
+      ],
+      "Service": "CnxtHdAudService",
+      "Mfg": "@oem28.inf,%cnxt%;Senary"
+    }
+  ],
+  "codec_registry": []
+}

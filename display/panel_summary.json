@@ -1,0 +1,64 @@
+{
+  "panel": "BOE0C97",
+  "manufacturer": "BOE",
+  "DisplayVendorID": "0x9e5",
+  "DisplayProductID": "0xc97",
+  "override_dir": "DisplayVendorID-9e5",
+  "override_file": "DisplayProductID-c97",
+  "native": {
+    "hactive": 2560,
+    "vactive": 1600,
+    "refresh_hz": 120.0,
+    "pixel_clock_hz": 554880000
+  },
+  "detailed_timings": [
+    {
+      "offset": 54,
+      "pixel_clock_hz": 554880000,
+      "hactive": 2560,
+      "hblank": 160,
+      "htotal": 2720,
+      "vactive": 1600,
+      "vblank": 100,
+      "vtotal": 1700,
+      "refresh_hz": 120.0,
+      "hsync_offset": 48,
+      "hsync_width": 32,
+      "vsync_offset": 63,
+      "vsync_width": 6,
+      "raw_hex": "c0d800a0a04064603020f60c59d71000001a"
+    },
+    {
+      "offset": 72,
+      "pixel_clock_hz": 277440000,
+      "hactive": 2560,
+      "hblank": 160,
+      "htotal": 2720,
+      "vactive": 1600,
+      "vblank": 100,
+      "vtotal": 1700,
+      "refresh_hz": 60.0,
+      "hsync_offset": 48,
+      "hsync_width": 32,
+      "vsync_offset": 63,
+      "vsync_width": 6,
+      "raw_hex": "606c00a0a04064603020f60c59d71000001a"
+    }
+  ],
+  "vrr_range_hz": [
+    48,
+    120
+  ],
+  "physical_cm": [
+    34,
+    22
+  ],
+  "edid_version": "1.4",
+  "hidpi_logical_modes": [
+    "1280x800",
+    "1440x900",
+    "1680x1050",
+    "1920x1200"
+  ],
+  "note": "EDID dumped from this machine; WUJIE14 panel_edid.bin / DisplayProductID-717 must NOT be reused."
+}

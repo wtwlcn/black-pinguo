@@ -1,0 +1,38 @@
+[
+  {
+    "area": "DeviceProperties",
+    "detail": "NVMe built-in markers removed for open source (disclosed drive count)"
+  },
+  {
+    "area": "SMBIOS",
+    "detail": "kept existing generated identifiers"
+  },
+  {
+    "area": "DeviceProperties",
+    "detail": "audio layout-id kept at PciRoot(0x0)/Pci(0x8,0x1)/Pci(0x0,0x6)"
+  },
+  {
+    "area": "Booter",
+    "detail": "DevirtualiseMmio=False, MmioWhitelist cleared: upstream 0xFD000000/0xFEE01000 do not match this machine (FCH is at 0xFED80000)"
+  },
+  {
+    "area": "Misc",
+    "detail": "ScanPolicy=0 for first bring-up (auto-detect Windows + macOS installer; tighten later)"
+  },
+  {
+    "area": "Misc",
+    "detail": "added OpenShell.efi as auxiliary tool (OpenCore 1.0.8 Tools schema)"
+  },
+  {
+    "area": "UEFI",
+    "detail": "AudioDevice path corrected to PciRoot(0x0)/Pci(0x8,0x1)/Pci(0x0,0x6) (AudioSupport stays False)"
+  },
+  {
+    "area": "Kernel",
+    "detail": "removed 0 entries with no bundle: "
+  },
+  {
+    "area": "ACPI",
+    "detail": "Add = SSDT-USBX.aml, SSDT-KBD-CID.aml, SSDT-USB-Reset.aml, SSDT-ALS0.aml"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "monitor": "BOE0C97",
+    "length": 256,
+    "manufacturer": "BOE",
+    "product_code": 3223,
+    "serial": 0,
+    "week": 44,
+    "year": 2023,
+    "edid_version": "1.4",
+    "digital": true,
+    "h_cm": 34,
+    "v_cm": 22,
+    "extension_count": 1,
+    "detailed_timings": [
+      {
+        "offset": 54,
+        "pixel_clock_hz": 554880000,
+        "hactive": 2560,
+        "hblank": 160,
+        "htotal": 2720,
+        "vactive": 1600,
+        "vblank": 100,
+        "vtotal": 1700,
+        "refresh_hz": 120.0,
+        "hsync_offset": 48,
+        "hsync_width": 32,
+        "vsync_offset": 63,
+        "vsync_width": 6,
+        "raw_hex": "c0d800a0a04064603020f60c59d71000001a"
+      },
+      {
+        "offset": 72,
+        "pixel_clock_hz": 277440000,
+        "hactive": 2560,
+        "hblank": 160,
+        "htotal": 2720,
+        "vactive": 1600,
+        "vblank": 100,
+        "vtotal": 1700,
+        "refresh_hz": 60.0,
+        "hsync_offset": 48,
+        "hsync_width": 32,
+        "vsync_offset": 63,
+        "vsync_width": 6,
+        "raw_hex": "606c00a0a04064603020f60c59d71000001a"
+      }
+    ],
+    "native": {
+      "hactive": 2560,
+      "vactive": 1600,
+      "refresh_hz": 120.0,
+      "pixel_clock_hz": 554880000
+    },
+    "range_limits_raw": "3078cccc37010a202020202020",
+    "vmin_hz": 48,
+    "vmax_hz": 120,
+    "hmin_khz": 204,
+    "hmax_khz": 204,
+    "max_pixel_clock_mhz": 550
+  }
+]

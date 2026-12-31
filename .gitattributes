@@ -1,0 +1,5 @@
+# EFI repository: byte-exactness matters.
+# Kext bundles carry _CodeSignature/CodeResources hashes, and AML/EFI binaries
+# must not be altered. Disable ALL end-of-line normalisation so a checkout on
+# macOS reproduces the exact bytes that were validated on Windows.
+* -text

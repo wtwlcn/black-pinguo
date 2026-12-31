@@ -1,0 +1,18 @@
+# local-only privacy identifiers (never commit)
+tools/local-identifiers.json
+
+# raw peripheral inventories: contain real MAC + device serial numbers
+usb/devices_all.json
+usb/topology.json
+
+# regenerable bulk output
+acpi_parsed/
+privacy-audit.json
+publish/
+
+# local reference copies of upstream repos
+reference/
+
+__pycache__/
+*.pyc
+.DS_Store

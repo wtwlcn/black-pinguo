@@ -1,0 +1,156 @@
+{
+  "machine": "HONOR BRI-XX",
+  "controllers": {
+    "XHC0": {
+      "pci": "1022:15B9",
+      "acpi": "\\_SB.PCI0.GP17.XHC0",
+      "path": "PciRoot(0x0)/Pci(0x8,0x1)/Pci(0x0,0x3)",
+      "ports": 7
+    },
+    "XHC1": {
+      "pci": "1022:15BA",
+      "acpi": "\\_SB.PCI0.GP17.XHC1",
+      "path": "PciRoot(0x0)/Pci(0x8,0x1)/Pci(0x0,0x4)",
+      "ports": 2
+    },
+    "XHC2": {
+      "pci": "n/a",
+      "acpi": "\\_SB.PCI0.GP19.XHC2",
+      "path": "PciRoot(0x0)/Pci(0x8,0x3)/Pci(0x0,0x0)",
+      "ports": 2
+    },
+    "XHC3": {
+      "pci": "1022:15C0",
+      "acpi": "\\_SB.PCI0.GP19.XHC3",
+      "path": "PciRoot(0x0)/Pci(0x8,0x3)/Pci(0x0,0x3)",
+      "ports": 2
+    },
+    "XHC4": {
+      "pci": "1022:15C1",
+      "acpi": "\\_SB.PCI0.GP19.XHC4",
+      "path": "PciRoot(0x0)/Pci(0x8,0x3)/Pci(0x0,0x4)",
+      "ports": 2
+    }
+  },
+  "ports": {
+    "XHC0-PRT1": {
+      "controller": "XHC0",
+      "port": 1,
+      "UsbConnector": 3,
+      "type": "external",
+      "evidence": "USB-A external (HID / mass-storage observed)"
+    },
+    "XHC0-PRT2": {
+      "controller": "XHC0",
+      "port": 2,
+      "UsbConnector": 3,
+      "type": "external",
+      "evidence": "USB-A external (HID observed)"
+    },
+    "XHC0-PRT3": {
+      "controller": "XHC0",
+      "port": 3,
+      "UsbConnector": 255,
+      "type": "internal",
+      "device": "Internal camera",
+      "usb_id": "3277:0045",
+      "evidence": "Windows location path"
+    },
+    "XHC0-PRT4": {
+      "controller": "XHC0",
+      "port": 4,
+      "UsbConnector": 255,
+      "type": "internal",
+      "device": "Internal fingerprint reader",
+      "usb_id": "27C6:5F10",
+      "evidence": "Windows location path"
+    },
+    "XHC0-PRT5": {
+      "controller": "XHC0",
+      "port": 5,
+      "UsbConnector": 255,
+      "type": "internal",
+      "device": "Internal Bluetooth (WCN685x)",
+      "usb_id": "0489:E0E1",
+      "evidence": "Windows location path"
+    },
+    "XHC0-PRT6": {
+      "controller": "XHC0",
+      "port": 6,
+      "UsbConnector": 3,
+      "type": "external",
+      "evidence": "USB-A external (UAS mass-storage observed)"
+    },
+    "XHC0-PRT7": {
+      "controller": "XHC0",
+      "port": 7,
+      "UsbConnector": 255,
+      "type": "unknown",
+      "evidence": "no device observed; verify on macOS"
+    },
+    "XHC1-PRT1": {
+      "controller": "XHC1",
+      "port": 1,
+      "UsbConnector": 255,
+      "type": "unknown",
+      "evidence": "no device observed; verify on macOS"
+    },
+    "XHC1-PRT2": {
+      "controller": "XHC1",
+      "port": 2,
+      "UsbConnector": 255,
+      "type": "unknown",
+      "evidence": "no device observed; verify on macOS"
+    },
+    "XHC2-PRT1": {
+      "controller": "XHC2",
+      "port": 1,
+      "UsbConnector": 255,
+      "type": "unknown",
+      "evidence": "no device observed; verify on macOS"
+    },
+    "XHC2-PRT2": {
+      "controller": "XHC2",
+      "port": 2,
+      "UsbConnector": 255,
+      "type": "unknown",
+      "evidence": "no device observed; verify on macOS"
+    },
+    "XHC3-PRT1": {
+      "controller": "XHC3",
+      "port": 1,
+      "UsbConnector": 3,
+      "type": "external",
+      "evidence": "USB-C external (hub / dock / RNDIS observed)"
+    },
+    "XHC3-PRT2": {
+      "controller": "XHC3",
+      "port": 2,
+      "UsbConnector": 3,
+      "type": "external",
+      "evidence": "USB-C external (USB GbE dock / composite device observed)"
+    },
+    "XHC4-PRT1": {
+      "controller": "XHC4",
+      "port": 1,
+      "UsbConnector": 3,
+      "type": "external",
+      "evidence": "USB-C external (phone HDB/RNDIS observed)"
+    },
+    "XHC4-PRT2": {
+      "controller": "XHC4",
+      "port": 2,
+      "UsbConnector": 255,
+      "type": "unknown",
+      "evidence": "no device observed; verify on macOS"
+    }
+  },
+  "connector_legend": {
+    "0": "USB2 A",
+    "3": "USB3 A",
+    "8": "USB-C",
+    "9": "USB-C w/ switch",
+    "255": "internal"
+  },
+  "warning": "PROVISIONAL. UsbConnector for external ports is a best guess (3). Confirm every port with USBToolBox on macOS before relying on this map. Internal ports 255 are verified by Windows location paths."
+}

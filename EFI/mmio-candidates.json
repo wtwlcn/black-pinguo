@@ -1,0 +1,17 @@
+{
+  "note": "Only if you later re-enable DevirtualiseMmio. Derived from this machine's DSDT operation regions; unverified on macOS.",
+  "candidates": [
+    {
+      "Address": 4275568640,
+      "Comment": "HONOR FCH/SPI (\\_SB.SMIC, 8 MiB)"
+    },
+    {
+      "Address": 4276092928,
+      "Comment": "LAPIC (architectural, 4 KiB)"
+    },
+    {
+      "Address": 4262133760,
+      "Comment": "EC ERAM/SMA2 window"
+    }
+  ]
+}

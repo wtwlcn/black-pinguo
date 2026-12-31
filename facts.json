@@ -1,0 +1,393 @@
+{
+  "acpi_tables": [
+    {
+      "reg_signature": "DSDT",
+      "aml_signature": "DSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000002",
+      "declared_length": 71920,
+      "actual_length": 71920
+    },
+    {
+      "reg_signature": "FADT",
+      "aml_signature": "FACP",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000002",
+      "declared_length": 268,
+      "actual_length": 268
+    },
+    {
+      "reg_signature": "SSD1",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00001000",
+      "declared_length": 1137,
+      "actual_length": 1137
+    },
+    {
+      "reg_signature": "SSD2",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00001000",
+      "declared_length": 4156,
+      "actual_length": 4156
+    },
+    {
+      "reg_signature": "SSD3",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00001000",
+      "declared_length": 248,
+      "actual_length": 248
+    },
+    {
+      "reg_signature": "SSD4",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 21630,
+      "actual_length": 21630
+    },
+    {
+      "reg_signature": "SSD5",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 3349,
+      "actual_length": 3349
+    },
+    {
+      "reg_signature": "SSD6",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 2234,
+      "actual_length": 2234
+    },
+    {
+      "reg_signature": "SSD7",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 7800,
+      "actual_length": 7800
+    },
+    {
+      "reg_signature": "SSD8",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 1729,
+      "actual_length": 1729
+    },
+    {
+      "reg_signature": "SSD9",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 5576,
+      "actual_length": 5576
+    },
+    {
+      "reg_signature": "SSDA",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 10910,
+      "actual_length": 10910
+    },
+    {
+      "reg_signature": "SSDB",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 39158,
+      "actual_length": 39158
+    },
+    {
+      "reg_signature": "SSDC",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 7345,
+      "actual_length": 7345
+    },
+    {
+      "reg_signature": "SSDD",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 3140,
+      "actual_length": 3140
+    },
+    {
+      "reg_signature": "SSDE",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 1905,
+      "actual_length": 1905
+    },
+    {
+      "reg_signature": "SSDF",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 1905,
+      "actual_length": 1905
+    },
+    {
+      "reg_signature": "SSDG",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 2618,
+      "actual_length": 2618
+    },
+    {
+      "reg_signature": "SSDH",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 87,
+      "actual_length": 87
+    },
+    {
+      "reg_signature": "SSDI",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 5124,
+      "actual_length": 5124
+    },
+    {
+      "reg_signature": "SSDJ",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 2013,
+      "actual_length": 2013
+    },
+    {
+      "reg_signature": "SSDK",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 3984,
+      "actual_length": 3984
+    },
+    {
+      "reg_signature": "SSDL",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 39101,
+      "actual_length": 39101
+    },
+    {
+      "reg_signature": "SSDM",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 20459,
+      "actual_length": 20459
+    },
+    {
+      "reg_signature": "SSDN",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 2325,
+      "actual_length": 2325
+    },
+    {
+      "reg_signature": "SSDO",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 2408,
+      "actual_length": 2408
+    },
+    {
+      "reg_signature": "SSDP",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 141,
+      "actual_length": 141
+    },
+    {
+      "reg_signature": "SSDQ",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000001",
+      "declared_length": 4085,
+      "actual_length": 4085
+    },
+    {
+      "reg_signature": "SSDT",
+      "aml_signature": "SSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000002",
+      "declared_length": 33814,
+      "actual_length": 33814
+    },
+    {
+      "reg_signature": "RSDT",
+      "aml_signature": "XSDT",
+      "oem": "HONOR",
+      "table_id": "EDK2____",
+      "revision": "00000002",
+      "declared_length": 380,
+      "actual_length": 380
+    }
+  ],
+  "edid": [
+    {
+      "monitor": "BOE0C97",
+      "length": 256,
+      "manufacturer": "BOE",
+      "product_code": 3223,
+      "serial": 0,
+      "week": 44,
+      "year": 2023,
+      "edid_version": "1.4",
+      "digital": true,
+      "h_cm": 34,
+      "v_cm": 22,
+      "extension_count": 1,
+      "detailed_timings": [
+        {
+          "offset": 54,
+          "pixel_clock_hz": 554880000,
+          "hactive": 2560,
+          "hblank": 160,
+          "htotal": 2720,
+          "vactive": 1600,
+          "vblank": 100,
+          "vtotal": 1700,
+          "refresh_hz": 120.0,
+          "hsync_offset": 48,
+          "hsync_width": 32,
+          "vsync_offset": 63,
+          "vsync_width": 6,
+          "raw_hex": "c0d800a0a04064603020f60c59d71000001a"
+        },
+        {
+          "offset": 72,
+          "pixel_clock_hz": 277440000,
+          "hactive": 2560,
+          "hblank": 160,
+          "htotal": 2720,
+          "vactive": 1600,
+          "vblank": 100,
+          "vtotal": 1700,
+          "refresh_hz": 60.0,
+          "hsync_offset": 48,
+          "hsync_width": 32,
+          "vsync_offset": 63,
+          "vsync_width": 6,
+          "raw_hex": "606c00a0a04064603020f60c59d71000001a"
+        }
+      ],
+      "native": {
+        "hactive": 2560,
+        "vactive": 1600,
+        "refresh_hz": 120.0,
+        "pixel_clock_hz": 554880000
+      },
+      "range_limits_raw": "3078cccc37010a202020202020",
+      "vmin_hz": 48,
+      "vmax_hz": 120,
+      "hmin_khz": 204,
+      "hmax_khz": 204,
+      "max_pixel_clock_mhz": 550
+    }
+  ],
+  "audio": {
+    "hdaudio_enum": [
+      {
+        "device": "FUNC_01&VEN_1002&DEV_AA01&SUBSYS_00AA0100&REV_1008",
+        "DeviceDesc": "@oem55.inf,%hdaudiodevicedescription%;AMD High Definition Audio Device",
+        "LocationInformation": "内部 High Definition Audio 总线",
+        "HardwareID": [
+          "HDAUDIO\\FUNC_01&VEN_1002&DEV_AA01&SUBSYS_00AA0100&REV_1008",
+          "HDAUDIO\\FUNC_01&VEN_1002&DEV_AA01&SUBSYS_00AA0100"
+        ],
+        "CompatibleIDs": [
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1002&CTLR_DEV_1640&VEN_1002&DEV_AA01&REV_1008",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1002&VEN_1002&DEV_AA01&REV_1008",
+          "HDAUDIO\\FUNC_01&VEN_1002&DEV_AA01&REV_1008",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1002&CTLR_DEV_1640&VEN_1002&DEV_AA01",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1002&VEN_1002&DEV_AA01",
+          "HDAUDIO\\FUNC_01&VEN_1002&DEV_AA01",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1002&CTLR_DEV_1640&VEN_1002",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1002&VEN_1002",
+          "HDAUDIO\\FUNC_01&VEN_1002",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1002&CTLR_DEV_1640",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1002",
+          "HDAUDIO\\FUNC_01&GF&VEN_1002&DEV_AA01&SUBSYS_00AA0100&REV_1008",
+          "HDAUDIO\\FUNC_01"
+        ],
+        "Service": "AtiHDAudioService",
+        "Mfg": "@oem55.inf,%amd%;Advanced Micro Devices"
+      },
+      {
+        "device": "FUNC_01&VEN_14F1&DEV_1F87&SUBSYS_1EE72057&REV_1001",
+        "DeviceDesc": "@oem28.inf,%codec.devicedesc%;Senary Audio",
+        "LocationInformation": "Internal High Definition Audio Bus",
+        "HardwareID": [
+          "HDAUDIO\\FUNC_01&VEN_14F1&DEV_1F87&SUBSYS_1EE72057&REV_1001",
+          "HDAUDIO\\FUNC_01&VEN_14F1&DEV_1F87&SUBSYS_1EE72057"
+        ],
+        "CompatibleIDs": [
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1022&CTLR_DEV_15E3&VEN_14F1&DEV_1F87&REV_1001",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1022&VEN_14F1&DEV_1F87&REV_1001",
+          "HDAUDIO\\FUNC_01&VEN_14F1&DEV_1F87&REV_1001",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1022&CTLR_DEV_15E3&VEN_14F1&DEV_1F87",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1022&VEN_14F1&DEV_1F87",
+          "HDAUDIO\\FUNC_01&VEN_14F1&DEV_1F87",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1022&CTLR_DEV_15E3&VEN_14F1",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1022&VEN_14F1",
+          "HDAUDIO\\FUNC_01&VEN_14F1",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1022&CTLR_DEV_15E3",
+          "HDAUDIO\\FUNC_01&CTLR_VEN_1022",
+          "HDAUDIO\\FUNC_01&GF&VEN_14F1&DEV_1F87&SUBSYS_1EE72057&REV_1001",
+          "HDAUDIO\\FUNC_01"
+        ],
+        "Service": "CnxtHdAudService",
+        "Mfg": "@oem28.inf,%cnxt%;Senary"
+      }
+    ],
+    "codec_registry": []
+  }
+}

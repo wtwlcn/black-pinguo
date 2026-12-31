@@ -1,0 +1,36 @@
+{
+  "upstream_repo": "lhdswl/mechrevo-wujie14-macos-tahoe",
+  "upstream_commit": "ecebbb55e3ab647289a4f5006836098800b598e7",
+  "groups": [
+    {
+      "name": "firmware",
+      "upstream_path": "hardware-profile/linux-firmware-wujie14/",
+      "files": 16,
+      "bytes": 3160541
+    },
+    {
+      "name": "runtime",
+      "upstream_path": "scripts/macos/runtime/",
+      "files": 27,
+      "bytes": 1165325
+    },
+    {
+      "name": "ext-display",
+      "upstream_path": "scripts/macos/ext-display/",
+      "files": 51,
+      "bytes": 940876
+    },
+    {
+      "name": "wujiebar",
+      "upstream_path": "apps/WujieBar/",
+      "files": 7,
+      "bytes": 2163890
+    },
+    {
+      "name": "upstream-scripts",
+      "upstream_path": "scripts/macos/",
+      "files": 55,
+      "bytes": 452719
+    }
+  ]
+}
